@@ -42,12 +42,32 @@ int main()
    
     cout << endl;
     cout << "Employee: " << name << endl;
-    cout << "Pay Rate: " << payRate << endl;
+    cout << "Pay Rate: $" << payRate << endl;
     cout << "Hours Worked: " << hoursWorked << endl;
-    cout << "Gross Pay: " << grossPay << endl;
-    cout << "Tax (14%): " << tax << endl;
+    cout << "Gross Pay: $" << grossPay << endl;
+    cout << "Tax (14%): $" << tax << endl;
     cout << "Net Pay (after tax + $50 bonus): $" << netPay << endl;
- 
+    
+
  
     return 0;
+
 }
+
+/*
+    Test Run #1
+    Employee: Jacobson
+    Pay Rate: $15.50
+    Hours Worked: 48.30
+    Gross Pay: $748.65
+    Tax (14%): $104.81
+    Net Pay (after tax + $50 bonus): $693.84
+
+    Test Run #2
+    Employee: Crawford
+    Pay Rate: $18.75
+    Hours Worked: 52.00
+    Gross Pay: $975.00
+    Tax (14%): $136.50
+    Net Pay (after tax + $50 bonus): $888.50
+    */
